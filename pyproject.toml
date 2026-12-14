@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-report-automation"
+version = "1.0.0"
+description = "Automação de relatórios de vendas e estoque em Python (CSV/SQLite para Excel, HTML e CSV)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["openpyxl>=3.1,<4.0"]
+
+[project.scripts]
+report-automation = "report_automation.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
