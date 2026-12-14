@@ -1,0 +1,36 @@
+data;produto;sku;categoria;quantidade;preco_unitario;estoque_atual
+01/12/2026;Teclado mecânico;TEC-001;Periféricos;2;249,90;18
+01/12/2026;Mouse sem fio;MOU-002;Periféricos;3;119,90;4
+01/12/2026;Monitor 24 polegadas;MON-003;Monitores;1;899,90;7
+01/12/2026;Headset USB;HEA-005;Áudio;2;189,90;12
+01/12/2026;Webcam Full HD;WEB-006;Vídeo;1;329,90;2
+02/12/2026;Teclado mecânico;TEC-001;Periféricos;1;249,90;18
+02/12/2026;Mouse sem fio;MOU-002;Periféricos;2;119,90;4
+02/12/2026;Monitor 24 polegadas;MON-003;Monitores;1;899,90;7
+02/12/2026;Cadeira ergonômica;CAD-004;Móveis;1;1.299,90;3
+02/12/2026;Headset USB;HEA-005;Áudio;1;189,90;12
+03/12/2026;Teclado mecânico;TEC-001;Periféricos;3;249,90;18
+03/12/2026;Mouse sem fio;MOU-002;Periféricos;2;119,90;4
+03/12/2026;Headset USB;HEA-005;Áudio;3;189,90;12
+03/12/2026;Webcam Full HD;WEB-006;Vídeo;1;329,90;2
+04/12/2026;Teclado mecânico;TEC-001;Periféricos;2;249,90;18
+04/12/2026;Mouse sem fio;MOU-002;Periféricos;4;119,90;4
+04/12/2026;Monitor 24 polegadas;MON-003;Monitores;1;899,90;7
+04/12/2026;Headset USB;HEA-005;Áudio;2;189,90;12
+04/12/2026;Webcam Full HD;WEB-006;Vídeo;2;329,90;2
+05/12/2026;Teclado mecânico;TEC-001;Periféricos;12;249,90;18
+05/12/2026;Mouse sem fio;MOU-002;Periféricos;15;119,90;4
+05/12/2026;Monitor 24 polegadas;MON-003;Monitores;6;899,90;7
+05/12/2026;Cadeira ergonômica;CAD-004;Móveis;4;1.299,90;3
+05/12/2026;Headset USB;HEA-005;Áudio;10;189,90;12
+05/12/2026;Webcam Full HD;WEB-006;Vídeo;8;329,90;2
+06/12/2026;Teclado mecânico;TEC-001;Periféricos;2;249,90;18
+06/12/2026;Mouse sem fio;MOU-002;Periféricos;3;119,90;4
+06/12/2026;Monitor 24 polegadas;MON-003;Monitores;1;899,90;7
+06/12/2026;Cadeira ergonômica;CAD-004;Móveis;1;1.299,90;3
+06/12/2026;Headset USB;HEA-005;Áudio;2;189,90;12
+06/12/2026;Webcam Full HD;WEB-006;Vídeo;1;329,90;2
+07/12/2026;Teclado mecânico;TEC-001;Periféricos;1;249,90;18
+07/12/2026;Mouse sem fio;MOU-002;Periféricos;2;119,90;4
+07/12/2026;Headset USB;HEA-005;Áudio;1;189,90;12
+07/12/2026;Webcam Full HD;WEB-006;Vídeo;1;329,90;2
